@@ -1,0 +1,6 @@
+{
+  "name": "koy-workflow",
+  "version": "0.1.0",
+  "description": "Turns rough requests into full jobs, gives vague 'make it better' notes a specific second round, adds a fresh-eyes critique to anything people will see, and caps testing on small edits.",
+  "author": { "name": "KOY Lens" }
+}
